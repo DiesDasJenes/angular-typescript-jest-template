@@ -57,7 +57,7 @@ export default {
   // forceCoverageMatch: [],
 
   // A path to a module which exports an async function that is triggered once before all test suites
-  globalSetup: 'jest-preset-angular/global-setup',
+  // globalSetup: undefined,
 
   // A path to a module which exports an async function that is triggered once after all test suites
   // globalTeardown: undefined,
@@ -142,7 +142,7 @@ export default {
   // snapshotSerializers: [],
 
   // The test environment that will be used for testing
-  // testEnvironment: "node",
+  testEnvironment: 'jest-preset-angular/environments/jest-jsdom-env',
 
   // Options that will be passed to the testEnvironment
   // testEnvironmentOptions: {},
